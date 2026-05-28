@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reservations — Noble Restaurant, Osogbo</title>
+  <meta name="description" content="Reserve your table at Noble Restaurant in Osogbo, Osun State. Fine Nigerian dining. Book online or call 0913 617 5578."/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar" id="navbar">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo">Noble <span>Restaurant</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html" class="active">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-reserve">
+      <a href="reservation.html" class="btn btn-gold">Reserve a Table</a>
+    </div>
+    <button class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="reservation.html">Reservations</a>
+  <a href="contact.html">Contact</a>
+  <a href="reservation.html" class="btn btn-gold">Reserve a Table</a>
+</div>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="wrap page-hero-content">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span style="color:var(--gold);">Reservations</span>
+    </div>
+    <div class="eyebrow">Book Your Experience</div>
+    <h1>Reserve Your Table</h1>
+    <p>Secure your seat and let us prepare an exceptional dining experience just for you.</p>
+  </div>
+</div>
+
+<!-- ══ RESERVATION CONTENT ══ -->
+<section class="sec">
+  <div class="wrap reservation-wrap">
+
+    <!-- LEFT: Info + Hours -->
+    <div class="res-info reveal">
+      <div class="eyebrow">Opening Hours</div>
+      <h3>When We're Open</h3>
+      <p>Walk-ins are welcome, but we recommend booking in advance — especially on weekends.</p>
+
+      <div class="hours-list">
+        <div class="hours-row" id="day-mon">
+          <span class="hours-day">Monday</span>
+          <span class="hours-time">7:30 am – 11:00 pm</span>
+        </div>
+        <div class="hours-row" id="day-tue">
+          <span class="hours-day">Tuesday</span>
+          <span class="hours-time">7:30 am – 11:00 pm</span>
+        </div>
+        <div class="hours-row" id="day-wed">
+          <span class="hours-day">Wednesday</span>
+          <span class="hours-time">7:30 am – 11:00 pm</span>
+        </div>
+        <div class="hours-row" id="day-thu">
+          <span class="hours-day">Thursday</span>
+          <span class="hours-time">7:30 am – 11:00 pm</span>
+        </div>
+        <div class="hours-row" id="day-fri">
+          <span class="hours-day">Friday</span>
+          <span class="hours-time">7:30 am – 11:00 pm</span>
+        </div>
+        <div class="hours-row" id="day-sat">
+          <span class="hours-day">Saturday</span>
+          <span class="hours-time">8:00 am – 11:30 pm</span>
+        </div>
+        <div class="hours-row" id="day-sun">
+          <span class="hours-day">Sunday</span>
+          <span class="hours-time">8:00 am – 11:00 pm</span>
+        </div>
+      </div>
+
+      <div class="res-note" style="margin-bottom:32px;">
+        <p>📞 Prefer to call? Reach us directly at <a href="tel:09136175578" style="color:var(--gold);">0913 617 5578</a> and we'll handle your reservation personally.</p>
+      </div>
+
+      <div class="res-note">
+        <p>🎉 <strong style="color:var(--text);">Private Events & Celebrations?</strong> We offer exclusive reservations for birthdays, anniversaries, and corporate events. Contact us for a tailored experience.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: Reservation Form -->
+    <div class="reveal d2">
+      <div class="res-form-wrap">
+        <div class="eyebrow">Book a Table</div>
+        <h3>Make Your Reservation</h3>
+
+        <form id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name <span class="req">*</span></label>
+              <input type="text" id="firstName" name="firstName" placeholder="Emeka" required/>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name <span class="req">*</span></label>
+              <input type="text" id="lastName" name="lastName" placeholder="Okafor" required/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="0801 234 5678" required/>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com"/>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date <span class="req">*</span></label>
+              <input type="date" id="date" name="date" required/>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time <span class="req">*</span></label>
+              <select id="time" name="time" required>
+                <option value="" disabled selected>Select time</option>
+                <option>7:30 AM</option>
+                <option>8:00 AM</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM — Lunch</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM — Dinner</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+                <option>10:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guests">Number of Guests <span class="req">*</span></label>
+            <select id="guests" name="guests" required>
+              <option value="" disabled selected>How many guests?</option>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6 Guests</option>
+              <option>7 – 10 Guests</option>
+              <option>10 – 20 Guests (Private Event)</option>
+              <option>20+ Guests (Special Event)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="occasion">Occasion (Optional)</label>
+            <select id="occasion" name="occasion">
+              <option value="" selected>No special occasion</option>
+              <option>Birthday Celebration</option>
+              <option>Anniversary</option>
+              <option>Business Dinner</option>
+              <option>Family Gathering</option>
+              <option>Date Night</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="requests">Special Requests (Optional)</label>
+            <textarea id="requests" name="requests" placeholder="Dietary restrictions, seating preferences, decorations, anything else you'd like us to know..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:17px;">
+            Confirm Reservation
+          </button>
+          <p style="text-align:center;margin-top:12px;font-size:0.78rem;color:var(--text3);">
+            We'll call or message you within 2 hours to confirm your booking.
+          </p>
+        </form>
+
+        <!-- Success Message -->
+        <div class="form-success" id="resSuccess">
+          <div class="form-success-icon">🍽️</div>
+          <h3>Your Table is Reserved!</h3>
+          <p>Thank you for choosing Noble Restaurant. We'll contact you within 2 hours to confirm your booking.</p>
+          <p style="margin-top:12px;">We look forward to welcoming you.</p>
+          <a href="menu.html" class="btn btn-outline" style="margin-top:28px;">Browse Our Menu</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">Noble <span>Restaurant</span></a>
+        <p>Fine dining in the heart of Osogbo. Authentic Nigerian cuisine crafted with elegance.</p>
+        <div class="footer-social">
+          <a href="#" class="soc-btn">📸</a>
+          <a href="#" class="soc-btn">📘</a>
+          <a href="#" class="soc-btn">💬</a>
+          <a href="#" class="soc-btn">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Opening Hours</h5>
+        <ul>
+          <li><a>Mon – Fri: 7:30am – 11pm</a></li>
+          <li><a>Saturday: 8am – 11:30pm</a></li>
+          <li><a>Sunday: 8am – 11pm</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:09136175578">0913 617 5578</a></li>
+          <li><a href="contact.html">Noble Restaurant, Osogbo</a></li>
+          <li><a href="contact.html">Osun State, Nigeria</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Noble Restaurant. All rights reserved.</p>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

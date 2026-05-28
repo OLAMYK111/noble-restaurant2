@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Menu — Noble Restaurant, Osogbo</title>
+  <meta name="description" content="Explore Noble Restaurant's full menu. Starters, main courses, grills, shawarma, and drinks. Fine Nigerian dining in Osogbo, Osun State."/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar" id="navbar">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo">Noble <span>Restaurant</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-reserve">
+      <a href="reservation.html" class="btn btn-gold">Reserve a Table</a>
+    </div>
+    <button class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="reservation.html">Reservations</a>
+  <a href="contact.html">Contact</a>
+  <a href="reservation.html" class="btn btn-gold">Reserve a Table</a>
+</div>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="wrap page-hero-content">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span style="color:var(--gold);">Menu</span>
+    </div>
+    <div class="eyebrow">Our Offerings</div>
+    <h1>The Noble Menu</h1>
+    <p>Every dish crafted with the finest ingredients, served with distinction.</p>
+  </div>
+</div>
+
+<!-- ══ MENU CONTENT ══ -->
+<section class="sec">
+  <div class="wrap">
+
+    <!-- TABS -->
+    <div class="menu-tabs reveal">
+      <button class="menu-tab active" data-tab="starters">Starters</button>
+      <button class="menu-tab" data-tab="mains">Main Course</button>
+      <button class="menu-tab" data-tab="grills">Grills</button>
+      <button class="menu-tab" data-tab="shawarma">Shawarma & Snacks</button>
+      <button class="menu-tab" data-tab="drinks">Drinks</button>
+    </div>
+
+    <!-- STARTERS -->
+    <div class="menu-panel active" id="tab-starters">
+      <div class="menu-section-title">Starters</div>
+      <div class="menu-grid">
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/food5.jpg" alt="Catfish Pepper Soup"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Catfish Pepper Soup</h4>
+            <p>Fresh catfish simmered in a rich, aromatic pepper soup broth with uziza leaves and utazi.</p>
+            <div class="menu-card-price">₦3,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food1.jpg" alt="Asun Peppered Goat"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Asun — Peppered Goat Meat</h4>
+            <p>Slow-roasted goat meat in a fiery blend of fresh peppers, onions, and house spices.</p>
+            <div class="menu-card-price">₦4,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food4.jpg" alt="Spring Rolls"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Spring Rolls (6 pieces)</h4>
+            <p>Crispy golden rolls stuffed with seasoned minced chicken and mixed vegetables. Served with dipping sauce.</p>
+            <div class="menu-card-price">₦2,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food3.jpg" alt="Peppered Gizzard"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Peppered Gizzard</h4>
+            <p>Tender chicken gizzard marinated and tossed in our signature scotch bonnet pepper sauce.</p>
+            <div class="menu-card-price">₦3,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food2.jpg" alt="Suya Platter"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Suya Platter</h4>
+            <p>Thinly sliced, spiced beef skewers grilled over an open flame. Served with raw onions, tomatoes, and suya spice.</p>
+            <div class="menu-card-price">₦3,800</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d3">
+          <div class="menu-card-img">
+            <img src="images/food5.jpg" alt="Moi Moi"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Noble Moi Moi</h4>
+            <p>Steamed bean pudding blended with peppers, onions, fish, and egg. A true Nigerian delicacy elevated.</p>
+            <div class="menu-card-price">₦2,000</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- MAIN COURSE -->
+    <div class="menu-panel" id="tab-mains">
+      <div class="menu-section-title">Main Course</div>
+      <div class="menu-grid">
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/jollofrice1.jpg" alt="Jollof Rice"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Jollof Rice & Grilled Chicken</h4>
+            <p>Our legendary smoky jollof rice with succulent grilled chicken and fried plantain.</p>
+            <div class="menu-card-price">₦4,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food2.jpg" alt="Pounded Yam"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Pounded Yam & Egusi Soup</h4>
+            <p>Silky smooth pounded yam served with rich egusi soup cooked with assorted meat and stockfish.</p>
+            <div class="menu-card-price">₦5,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food1.jpg" alt="Amala"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Amala, Ewedu & Gbegiri</h4>
+            <p>Authentic Yoruba classic — dark, smooth amala served with ewedu draw soup and gbegiri bean soup.</p>
+            <div class="menu-card-price">₦4,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/jollofrice2.jpg" alt="Ofada Rice"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Ofada Rice & Ayamase</h4>
+            <p>Local unpolished ofada rice served with the famous green pepper designer stew with assorted meat.</p>
+            <div class="menu-card-price">₦5,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food3.jpg" alt="Fried Rice"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Noble Fried Rice & Turkey</h4>
+            <p>Fragrant fried rice tossed with vegetables, liver, and prawns. Served with golden turkey.</p>
+            <div class="menu-card-price">₦5,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d3">
+          <div class="menu-card-img">
+            <img src="images/food4.jpg" alt="Oha Soup"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Oha Soup & Semolina</h4>
+            <p>Traditional Igbo oha leaf soup cooked with cocoyam thickener, dried fish, and assorted meat.</p>
+            <div class="menu-card-price">₦5,500</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- GRILLS -->
+    <div class="menu-panel" id="tab-grills">
+      <div class="menu-section-title">Grills</div>
+      <div class="menu-grid">
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/food4.jpg" alt="Grilled Whole Chicken"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Grilled Whole Chicken</h4>
+            <p>Full chicken marinated overnight in house spices, grilled over charcoal to smoky perfection. Served with chips or rice.</p>
+            <div class="menu-card-price">₦12,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food3.jpg" alt="Grilled Tilapia"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Grilled Tilapia</h4>
+            <p>Fresh whole tilapia marinated in peppers and seasoning, grilled on an open flame. Served with fried plantain and sauce.</p>
+            <div class="menu-card-price">₦7,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food1.jpg" alt="Grilled Catfish"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Grilled Catfish (Point & Kill)</h4>
+            <p>Select your catfish, we grill it. Served with pepper sauce, onions, and your choice of side.</p>
+            <div class="menu-card-price">₦9,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food5.jpg" alt="Beef Ribs"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Peppered Beef Ribs</h4>
+            <p>Slow-cooked beef ribs, rubbed with suya spice and roasted until fall-off-the-bone tender.</p>
+            <div class="menu-card-price">₦8,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food2.jpg" alt="Grilled Gizzard"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Peppered Gizzard (Large)</h4>
+            <p>Generous portion of gizzard marinated and tossed in our rich, bold pepper sauce. A Noble favourite.</p>
+            <div class="menu-card-price">₦4,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d3">
+          <div class="menu-card-img">
+            <img src="images/food4.jpg" alt="Mixed Grill Platter"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Noble Mixed Grill Platter</h4>
+            <p>A celebration platter — chicken, beef, fish, and prawns, all grilled and served together. Perfect for sharing.</p>
+            <div class="menu-card-price">₦18,000</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SHAWARMA & SNACKS -->
+    <div class="menu-panel" id="tab-shawarma">
+      <div class="menu-section-title">Shawarma & Snacks</div>
+      <div class="menu-grid">
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/shawarma.jpg" alt="Chicken Shawarma"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Chicken Shawarma</h4>
+            <p>Tender marinated chicken in soft flatbread with fresh vegetables, coleslaw, and Noble sauce.</p>
+            <div class="menu-card-price">₦3,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/shawarma.jpg" alt="Beef Shawarma"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Beef Shawarma</h4>
+            <p>Seasoned beef strips wrapped in warm flatbread with lettuce, tomatoes, and garlic mayo.</p>
+            <div class="menu-card-price">₦4,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food4.jpg" alt="Noble Burger"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Noble Beef Burger</h4>
+            <p>Juicy beef patty with caramelised onions, lettuce, cheese, and our house sauce in a toasted brioche bun.</p>
+            <div class="menu-card-price">₦4,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food3.jpg" alt="Chicken Wings"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Spicy Chicken Wings (8pcs)</h4>
+            <p>Crispy double-fried wings coated in a sweet, spicy, house glaze. Served with creamy dipping sauce.</p>
+            <div class="menu-card-price">₦4,000</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food5.jpg" alt="Samosa"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Noble Samosa (4pcs)</h4>
+            <p>Crispy pastry triangles filled with spiced minced beef, potatoes, and fresh herbs. Served with chilli sauce.</p>
+            <div class="menu-card-price">₦2,200</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d3">
+          <div class="menu-card-img">
+            <img src="images/food2.jpg" alt="Chips"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Seasoned Chips & Chicken</h4>
+            <p>Thick-cut golden chips seasoned with suya spice, served alongside a quarter grilled chicken.</p>
+            <div class="menu-card-price">₦3,000</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="menu-panel" id="tab-drinks">
+      <div class="menu-section-title">Drinks & Beverages</div>
+      <div class="menu-grid">
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/food5.jpg" alt="Chapman"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Noble Chapman</h4>
+            <p>The classic Nigerian cocktail — Fanta, Sprite, Angostura bitters, cucumber, and grenadine over ice.</p>
+            <div class="menu-card-price">₦2,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food3.jpg" alt="Zobo Drink"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Fresh Zobo (Hibiscus)</h4>
+            <p>Freshly brewed zobo drink infused with ginger, cloves, and pineapple. Chilled and refreshing.</p>
+            <div class="menu-card-price">₦1,500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food4.jpg" alt="Kunu"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Chilled Kunu</h4>
+            <p>Traditional millet drink blended with ginger, pepper, and sweet potato. A Northern classic, served chilled.</p>
+            <div class="menu-card-price">₦1,200</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d1">
+          <div class="menu-card-img">
+            <img src="images/food2.jpg" alt="Soft Drinks"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Soft Drinks</h4>
+            <p>Coca-Cola, Pepsi, Fanta, Sprite, 7Up — chilled and served in glass bottles.</p>
+            <div class="menu-card-price">₦500</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d2">
+          <div class="menu-card-img">
+            <img src="images/food1.jpg" alt="Bottled Water"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Still / Sparkling Water</h4>
+            <p>Premium still or sparkling mineral water, chilled and served tableside.</p>
+            <div class="menu-card-price">₦400</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal d3">
+          <div class="menu-card-img">
+            <img src="images/food5.jpg" alt="Fresh Juice"/>
+          </div>
+          <div class="menu-card-body">
+            <h4>Fresh Fruit Juice</h4>
+            <p>Freshly blended seasonal fruits — watermelon, mango, or pineapple. No added sugar.</p>
+            <div class="menu-card-price">₦2,000</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<div class="cta-band">
+  <div class="cta-band-overlay"></div>
+  <div class="wrap cta-band-content text-center">
+    <div class="eyebrow" style="justify-content:center;">Ready to Dine?</div>
+    <h2>Reserve Your Table Today</h2>
+    <p>Book ahead and we'll have everything prepared for your arrival.</p>
+    <a href="reservation.html" class="btn btn-gold btn-lg">Make a Reservation</a>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">Noble <span>Restaurant</span></a>
+        <p>Fine dining in the heart of Osogbo. Authentic Nigerian cuisine crafted with elegance.</p>
+        <div class="footer-social">
+          <a href="#" class="soc-btn">📸</a>
+          <a href="#" class="soc-btn">📘</a>
+          <a href="#" class="soc-btn">💬</a>
+          <a href="#" class="soc-btn">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Opening Hours</h5>
+        <ul>
+          <li><a>Mon – Fri: 7:30am – 11pm</a></li>
+          <li><a>Saturday: 8am – 11:30pm</a></li>
+          <li><a>Sunday: 8am – 11pm</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:09136175578">0913 617 5578</a></li>
+          <li><a href="contact.html">Noble Restaurant, Osogbo</a></li>
+          <li><a href="contact.html">Osun State, Nigeria</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Noble Restaurant. All rights reserved.</p>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
